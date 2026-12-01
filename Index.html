@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#101827">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <meta name="apple-mobile-web-app-title" content="My Expenses">
+
+  <title>My Expense Tracker</title>
+
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div id="app">
+
+    <header class="topbar">
+
+      <div>
+
+        <p class="eyebrow">PERSONAL FINANCE</p>
+
+        <h1>My Expenses</h1>
+
+      </div>
+
+      <div class="avatar">A</div>
+
+    </header>
+
+    <main>
+
+      <section class="balance-card">
+
+        <p>Total balance</p>
+
+        <h2 id="balance">₹0.00</h2>
+
+        <div class="balance-details">
+
+          <div>
+
+            <span>Income</span>
+
+            <strong id="income">₹0.00</strong>
+
+          </div>
+
+          <div>
+
+            <span>Expenses</span>
+
+            <strong id="expenses">₹0.00</strong>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="section-heading">
+
+        <h2>Overview</h2>
+
+        <span id="current-month"></span>
+
+      </section>
+
+      <section class="stats-grid">
+
+        <div class="stat-card">
+
+          <span>Transactions</span>
+
+          <strong id="transaction-count">0</strong>
+
+        </div>
+
+        <div class="stat-card">
+
+          <span>This month spent</span>
+
+          <strong id="monthly-spent">₹0</strong>
+
+        </div>
+
+      </section>
+
+      <section class="section-heading">
+
+        <h2>Recent transactions</h2>
+
+      </section>
+
+      <section id="transaction-list" class="transaction-list">
+
+        <div class="empty-state">
+
+          <span>💸</span>
+
+          <h3>No transactions yet</h3>
+
+          <p>Your transactions will appear here.</p>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <button id="add-transaction" class="add-button">
+
+      + Add transaction
+
+    </button>
+
+    <nav class="bottom-nav">
+
+      <span class="active">⌂ Home</span>
+
+      <span>◷ History</span>
+
+      <span>▤ Reports</span>
+
+      <span>⚙ Settings</span>
+
+    </nav>
+
+  </div>
+
+  <script src="db.js"></script>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
