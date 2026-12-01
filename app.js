@@ -231,3 +231,16 @@ document.getElementById("transaction-list")
   });
 
 renderDashboard();
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("./service-worker.js")
+      .then(() => {
+        console.log("Offline support activated!");
+      })
+      .catch(error => {
+        console.error("Service worker error:", error);
+      });
+  });
+}
+
