@@ -1,0 +1,12 @@
+
+{
+  "name": "My Expense Tracker",
+  "short_name": "My Expenses",
+  "description": "Personal offline expense tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
